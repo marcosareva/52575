@@ -1,0 +1,6 @@
+variable = 12
+if (variable == 11) {
+    console.log(variable + 1)
+} else {
+    console.log(variable + 2)
+}
